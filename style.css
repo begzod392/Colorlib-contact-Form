@@ -1,0 +1,19 @@
+.z{
+     background-color: rgb(255, 255, 255);
+     
+     width: 500px;
+}
+body{
+     height: 700px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 500px  ;
+}
+button{
+    background-color: chartreuse;
+    width: 250px;
+}
+div{
+    text-align: center;
+}
